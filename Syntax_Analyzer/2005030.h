@@ -90,7 +90,7 @@ public:
             return child[0]->startLine;
         }
         else{
-            child[0]->sLine();
+            return child[0]->sLine();
         }
     }
         int eLine(){
@@ -98,7 +98,7 @@ public:
             return child[child.size()-1]->endLine;
         }
         else{
-            child[child.size()-1]->eLine();
+            return child[child.size()-1]->eLine();
         }
     }
     
